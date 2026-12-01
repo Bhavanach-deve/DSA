@@ -1,5 +1,5 @@
 //Given an array arr[] of unique elements. Generate all possible permutations of the elements in the array.
-package Recursion;
+package Recursion.Permutation;
 
 import java.util.ArrayList;
 import java.util.List;
