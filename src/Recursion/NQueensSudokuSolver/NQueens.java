@@ -1,4 +1,4 @@
-package Recursion;
+package Recursion.NQueensSudokuSolver;
 
 import java.util.ArrayList;
 
