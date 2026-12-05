@@ -1,3 +1,4 @@
+//Given two integers n and k, find the k-th permutation sequence of the first n natural numbers arranged in lexicographical order. Return the answer as a string.
 package Recursion.Permutation;
 
 import java.util.ArrayList;
