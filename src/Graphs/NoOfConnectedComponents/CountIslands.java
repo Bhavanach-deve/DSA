@@ -22,7 +22,6 @@ public class CountIslands
             for(int j=0;j<m;j++){
                 if(grid.get(i).charAt(j)=='L'&&!visited[i][j]){
                     count++;
-
                     Queue<int[]> q=new LinkedList<>();
                     q.add(new int[]{i,j});
                     visited[i][j]=true;
