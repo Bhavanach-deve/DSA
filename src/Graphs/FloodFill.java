@@ -24,7 +24,7 @@ public class FloodFill
             int nrow=row+delRow[i];
             int ncol=col+delCol[i];
 
-            if(nrow>=0&&nrow<n&&ncol>=0&&ncol<m && image[nrow][ncol]==initialColor && ans[nrow][ncol]!=newColor){
+            if(nrow>=0 && nrow<n && ncol>=0 && ncol<m && image[nrow][ncol]==initialColor && ans[nrow][ncol]!=newColor){
                 dfs(nrow,ncol,ans,image,newColor,delRow,delCol,initialColor);
             }
         }
