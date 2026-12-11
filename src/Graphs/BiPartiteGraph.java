@@ -1,3 +1,10 @@
+//Given an undirected graph represented by an adjacency list adj[][], check whether the graph is bipartite or not.
+//
+//A bipartite graph is a graph whose vertices can be colored using two colors such that no two adjacent vertices have the same color. Equivalently, the vertices can be divided into two disjoint sets such that:
+//
+//Every edge connects a vertex from one set to a vertex in the other set.
+//No edge connects two vertices within the same set.
+
 package Graphs;
 
 import java.util.ArrayList;
