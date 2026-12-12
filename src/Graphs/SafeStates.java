@@ -1,8 +1,11 @@
+// Given a directed graph represented by an adjacency list adj[][], where adj[u] contains all vertices reachable from vertex u through a directed edge, find all the safe nodes in the graph.
+//A terminal node is a vertex with no outgoing edges.
+//A vertex is called safe if every possible path starting from it eventually reaches a terminal node. All terminal nodes are also considered safe nodes.
+//Return all safe nodes in sorted order.
+
 package Graphs;
 
 import java.util.ArrayList;
-
-
 
 public class SafeStates
 {
