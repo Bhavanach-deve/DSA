@@ -17,6 +17,8 @@ public class AlienDictionary {
         for(int i = 0; i < 26; i++) {
             adj.add(new ArrayList<>());
         }
+        //
+        // Avoid adding duplicate edges
 
         boolean present[] = new boolean[26];
         int uniqueCount = 0;
