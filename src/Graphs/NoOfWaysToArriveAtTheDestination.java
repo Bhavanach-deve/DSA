@@ -88,7 +88,7 @@ public class NoOfWaysToArriveAtTheDestination
         addEdge(adj, 1, 2, 3);
         addEdge(adj, 1, 3, 3);
         addEdge(adj, 2, 3, 4);
-        addEdge(adj, 2, 3, 4);
+
 
         System.out.println(countShortesPaths(adj));
 
