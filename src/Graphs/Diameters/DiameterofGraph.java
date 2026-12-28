@@ -2,7 +2,7 @@
 // where adj[u] contains all vertices directly connected to vertex u.
 //Find the diameter of the graph. Diameter of a graph is the number of edges in the longest path between any two vertices in the graph.
 //Note: The graph does not contain any cycles.
-package Graphs;
+package Graphs.Diameters;
 
 import java.util.ArrayList;
 
